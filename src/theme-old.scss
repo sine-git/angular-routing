@@ -1,0 +1,25 @@
+/* @use "@angular/material" as mat;
+
+@include mat.core();
+
+$custom-primary: (
+  50: #ff7900,
+  100: #ff7900,
+  200: #ff7900,
+  300: #ff7900,
+  400: #ff7900,
+  500: #ff7900,
+  600: #ff7900,
+  700: #ff7900,
+  800: #ff7900,
+);
+$primary: mat.m2-define-palette($custom-primary);
+
+$custom-theme: mat.m2-define-light-theme(
+  (
+    color: (
+      primary: $primary,
+    ),
+  )
+);
+ */

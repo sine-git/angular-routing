@@ -1,0 +1,29 @@
+@use "../../../styles" as styles;
+.content {
+  display: flex;
+  overflow-y: hidden;
+  height: 100vh;
+  background: styles.$inverse-surface;
+}
+
+.rightside {
+  flex: 1 auto;
+  overflow-y: scroll;
+  display: flex;
+  flex-direction: column;
+  background: styles.$surface;
+  border-radius: 20px;
+  margin: 10px 0 10px 0;
+}
+
+app-app-bar {
+  flex: 0 0 auto;
+}
+
+.body {
+  flex: 1 1 auto;
+  overflow-y: auto;
+  background: styles.$elevenary-10;
+  padding: 0 32px 32px 30px;
+  margin-top: 10px;
+}

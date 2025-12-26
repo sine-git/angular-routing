@@ -1,1 +1,51 @@
-/* You can add global styles to this file, and also import other style files */
+@use "@angular/material" as mat;
+@use "theme-colors.scss" as custom-colors;
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+@include mat.core();
+
+$primary: #ff7900;
+$primary-10: #ff79001a;
+$tertiary: #a885d8;
+$tertiary-10: #a885d81a;
+$inverse-surface: #1c1b1f;
+$inverse-surface-10: #1c1b1f1a;
+$surface: #ffffff;
+$elevenary: #dddddd;
+$elevenary-10: #dddddd1a;
+$my-theme: mat.define-theme(
+  (
+    color: (
+      theme-type: light,
+      // Définissez le mode clair ou sombre
+      primary: custom-colors.$primary-palette,
+      //secondary: custom-colors.$secondary-palette,
+      tertiary: custom-colors.$tertiary-palette,
+    ),
+    // Vous pouvez aussi configurer la typographie ici si nécessaire
+  )
+);
+
+// 5. Appliquez le thème
+html {
+  @include mat.all-component-themes($my-theme);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: Roboto;
+}
+® body {
+  overflow-y: hidden;
+}
+
+html,
+body {
+  height: 100%;
+}
+body {
+  margin: 0;
+  font-family: Roboto, "Helvetica Neue", sans-serif;
+}

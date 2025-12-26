@@ -1,0 +1,13 @@
+@use "../../../styles.scss";
+.list-tile {
+  display: flex;
+  align-items: center;
+  padding-bottom: 30px;
+  gap: 10px;
+}
+.avatar {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background-color: styles.$elevenary;
+}

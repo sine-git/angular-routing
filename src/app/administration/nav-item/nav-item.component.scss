@@ -1,0 +1,13 @@
+@use "../../../styles" as styles;
+.nav-item {
+  display: flex;
+  padding: 12px 16px 12px 16px;
+  height: 44px;
+  gap: 12px;
+}
+
+.nav-item:hover {
+  background-color: styles.$primary-10;
+  color: styles.$primary;
+  cursor: pointer;
+}

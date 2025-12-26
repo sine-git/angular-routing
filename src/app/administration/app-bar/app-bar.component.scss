@@ -1,0 +1,71 @@
+@use "../../../styles" as styles;
+.app-bar {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 28px 32px 16px 32px;
+  box-shadow: 0.4px 1px 4px styles.$inverse-surface-10;
+}
+
+.leading {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.leading .title {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.leading .sub-title {
+  font-size: 14px;
+}
+
+.trailing {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 22px;
+}
+
+.trailing .avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: styles.$elevenary;
+}
+
+.trailing .title {
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.trailing .sub-title {
+  font-size: 12px;
+}
+
+.list-tile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.trailing .bell {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background-color: styles.$elevenary;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.trailing .bell img {
+  width: 30px;
+  height: 30px;
+}
+
+.trailing i {
+  font-size: 24px;
+}

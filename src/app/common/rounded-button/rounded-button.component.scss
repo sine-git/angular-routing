@@ -1,0 +1,20 @@
+@use "../../../styles.scss" as styles;
+.outlined {
+  border-width: 0.4px;
+  background-color: styles.$surface;
+}
+
+.filled {
+  background-color: styles.$primary;
+  color: #ffffff;
+  border: none;
+}
+
+button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px 12px 20px;
+  border-radius: 24px;
+  font-weight: bold;
+}

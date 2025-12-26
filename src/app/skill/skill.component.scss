@@ -1,0 +1,16 @@
+.page {
+  padding: 16px;
+  position: relative;
+}
+
+.list {
+  //background-color: purple;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+}
+.skill {
+  display: flex;
+  gap: 10px;
+}
